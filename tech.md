@@ -6,5 +6,5 @@ Javascript for game logic
 
 Script Files
 
-ship.js: Handles player movement, and commands
-enemy.js: Handles enemy AI
+* ship.js: Handles player movement, and commands
+* enemy.js: Handles enemy AI
