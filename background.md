@@ -1,0 +1,1 @@
+Hyper space neon is a shoot em up, inspired by Galaga, allows you to take control of a space bounty hunter in a quest to eradicate the sister space bandits. The game is displayed horizontally as bandit ships attempt to take you down.
